@@ -21,10 +21,10 @@ and the count, like Mastermind with words.
 - **8 rounds**, words from 4 to 8 letters, drawn from a bank of 59 original clues.
 - **45 seconds and 3 checks per round.** Run out of either and the round ends unsolved.
 - **Scoring:** 100 base + 10 per letter + 20 per unused check + up to 30 time bonus +
-10 per round of your streak, minus 5 per flip — so a sharp player flips little and
-checks rarely. A hint (H) reveals one wrong tile for 15 points.
+  10 per round of your streak, minus 5 per flip — so a sharp player flips little and
+  checks rarely. A hint (H) reveals one wrong tile for 15 points.
 - **Game over screen** shows the total, words solved, best streak, total flips and a rank
-(Apprentice Flipper → Word Wizard). The best score is kept in the browser.
+  (Apprentice Flipper → Word Wizard). The best score is kept in the browser.
 
 ## Controls
 
