@@ -1,3 +1,7 @@
+[![make.fun · u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![rank](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/jonasaples-05/makefun-word-game/rank.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![reward](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/jonasaples-05/makefun-word-game/reward.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+
 # Flipword — the two-faced letter game
 
 An original word game for the make.fun bounty **“Build a Word Game People Want to Play”**.
@@ -17,10 +21,10 @@ and the count, like Mastermind with words.
 - **8 rounds**, words from 4 to 8 letters, drawn from a bank of 59 original clues.
 - **45 seconds and 3 checks per round.** Run out of either and the round ends unsolved.
 - **Scoring:** 100 base + 10 per letter + 20 per unused check + up to 30 time bonus +
-  10 per round of your streak, minus 5 per flip — so a sharp player flips little and
-  checks rarely. A hint (H) reveals one wrong tile for 15 points.
+10 per round of your streak, minus 5 per flip — so a sharp player flips little and
+checks rarely. A hint (H) reveals one wrong tile for 15 points.
 - **Game over screen** shows the total, words solved, best streak, total flips and a rank
-  (Apprentice Flipper → Word Wizard). The best score is kept in the browser.
+(Apprentice Flipper → Word Wizard). The best score is kept in the browser.
 
 ## Controls
 
